@@ -36,7 +36,7 @@
 <main>
 
 <h1>Privacy policy for Recipe book</h1>
-<p class="date">Last updated: 24 December 2026</p>
+<p class="date">Last updated: 27 December 2026</p>
 
 <p>Recipe book is an Android app for keeping your own recipes. It is made by Peter Griep, who publishes on Google Play as FailedLanguageLearner. On this page, "I" and "me" mean Peter Griep.</p>
 <p>Questions about your privacy: <a href="mailto:failedlanguagelearner@gmail.com">failedlanguagelearner@gmail.com</a></p>
@@ -55,7 +55,7 @@
 <p>The app keeps these things in its own private storage on your phone:</p>
 <ul>
 <li>your recipes, with your notes, tags and ratings, the web address a recipe came from, and the dates you added, changed and cooked it;</li>
-<li>the photos you add to recipes (the app saves its own copies);</li>
+<li>the photos you add to recipes, and the picture the app finds for a recipe you import (the app saves its own copies);</li>
 <li>your cookbooks, meal plan, shopping list and cooking journal;</li>
 <li>your settings;</li>
 <li>your Google key, if you set up smart reading (section 4);</li>
@@ -67,9 +67,9 @@
 <h2>2. What leaves your phone, and when</h2>
 <p>Things leave your phone only in these cases:</p>
 <ul>
-<li><strong>When you use the app's browser:</strong> what you search for goes to the search engine DuckDuckGo, and the websites you open see you much as they would in any web browser. The browser part belongs to Android, and it checks web addresses with Google's Safe Browsing service (section 3).</li>
+<li><strong>When you use the app's browser:</strong> what you search for goes to the search engine DuckDuckGo, and the websites you open see you much as they would in any web browser. When you import a recipe, the app also fetches a picture for it, and for a post on Instagram it can ask Instagram for the post again and load parts of its video once more (section 3). The browser part belongs to Android, and it checks web addresses with Google's Safe Browsing service (section 3).</li>
 <li><strong>When you use smart reading:</strong> to Google, and only if you have set it up (section 4).</li>
-<li><strong>From the part that reads photos on the phone:</strong> your photos stay on the phone, but this part is made by Google and sends Google some technical figures (section 5).</li>
+<li><strong>From the parts that read and check pictures on the phone:</strong> the pictures stay on the phone, but these parts are made by Google and send Google some technical figures (section 5).</li>
 <li><strong>When you share, send, print or save a backup:</strong> to wherever you choose (section 7).</li>
 <li><strong>When your phone backs itself up:</strong> to your own Google account (section 8).</li>
 </ul>
@@ -86,11 +86,14 @@
 <p>Every website you open learns what any web browser would tell it: your internet (IP) address, the kind of phone and browser you have, and the cookies that site saved earlier. Android's web view usually also tells each website the ID of the app it is running in (com.familyrecipes.recipe_book), so a site can tell that you are using Recipe book. Pages can show their own adverts and use their own tracking. Each website's own privacy policy applies. I do not control these websites.</p>
 
 <h3>Cookies and signing in</h3>
-<p>Websites can save cookies and similar data in the app's browser. That is how you stay signed in, for example to a newspaper you subscribe to. They are kept on your phone (but see section 8 about your phone's backup). The app itself does not read your passwords or your cookies.</p>
+<p>Websites can save cookies and similar data in the app's browser. That is how you stay signed in, for example to a newspaper you subscribe to. They are kept on your phone (but see section 8 about your phone's backup). The app itself does not read your passwords or your cookies. When the app asks a site for something from inside a page, as it does for the picture of an Instagram post, the request carries that site's cookies, as the page's own requests do. The app still does not read them.</p>
 <p>The app has no button for clearing cookies. Clearing the app's storage removes them (section 12).</p>
 
 <h3>Importing a recipe from a page</h3>
-<p>When you press Import, the app reads the page you are looking at: the recipe details the page publishes about itself, the words shown on the page and, for a video or a social media post, the words written under it. This reading happens on your phone. With smart reading on, the words can then be sent to Google (section 4). To get the recipe's picture, the app downloads it from the address the page gives. The site that holds the picture sees your internet address, and is told which website you were on (the site, not the page).</p>
+<p>When you press Import, the app reads the page you are looking at: the recipe details the page publishes about itself, the words shown on the page and, for a video or a social media post, the words written under it. This reading happens on your phone. With smart reading on, the words can then be sent to Google (section 4).</p>
+<p>To get the recipe's picture, the app downloads it from the address the page gives. The site that holds the picture sees your internet address, and is told which website you were on (the site, not the page). For a post on Instagram the app looks further, as the next two paragraphs say.</p>
+<p>The picture Instagram gives for a video has a play button drawn on it, and the picture a cook chooses to stand for a video (its cover) often shows the cook and not the dish. So when you press Import on an Instagram post, the app looks in the page for the post's own pictures and video. If they are not there, the app asks Instagram for the same post again, sometimes more than once, from inside the page, in the form Instagram shows in a web browser. Instagram sees that request as it sees the page itself, with any cookies it has saved in the app's browser. The app then downloads the cover and, where Instagram keeps one, the video's first picture, or a few of the post's pictures when it has several. If neither of a video's two pictures shows the food alone, and a recipe was found in the post, the app loads parts of the video again inside the page, without sound, and takes still pictures from it, one at a time, until it finds one of the food. That uses mobile data, up to about as much as watching the video.</p>
+<p>For a video, or a post with several pictures, the app checks the pictures on your phone, to choose one that shows the food and no person (section 5). It finds whether a picture has a face in it and how large the face is. It does not work out who anyone is, and it keeps nothing about a face. The pictures are not sent to Google or to me, and nothing more is sent to Gemini. The pictures the app does not choose are not kept. When the app finds a person in every picture from a video, the recipe gets no picture. You see the chosen picture on "Check and save", or on the recipe itself if you save before it has arrived, and you can remove it.</p>
 <p>If you share a link into the app from another app, or paste a link, the app opens that page and imports the recipe by itself if it finds one. With smart reading on, a YouTube link that you share or paste is sent to Google as soon as its page has loaded, without another press (section 4).</p>
 <p>The app keeps no list of the pages you visit. It saves a page's address only together with a recipe you import from it.</p>
 
@@ -127,16 +130,17 @@
 <h3>Stopping</h3>
 <p>Under More you can switch off "Use Google Gemini" or press "Remove the key" at any time. The app then reads photos on the phone instead. If you press Cancel while Google is reading, the app does not start the next reading. It cannot stop the one that is under way, or call back what has already been sent. To cancel the key itself, delete it on <a href="https://aistudio.google.com/api-keys">Google's key page</a>.</p>
 
-<h2>5. Reading photos on the phone</h2>
+<h2>5. Reading and checking pictures on the phone</h2>
 <p>Without smart reading, or when Google cannot read your photos (for example with no internet, or when Google's free limit is reached), the app reads the words in your photos on the phone itself. It uses a text reader made by Google, called ML Kit, which is built into the app. Google says this reader works entirely on the phone and does not send your photos or the words in them to Google. (With smart reading on and "Translate recipes I add" switched on, the recipe it has read is then sent to Google to be translated: section 4.)</p>
-<p>Google says its text reader does send Google some technical information about how it is working:</p>
+<p>When you import a post from Instagram (section 3), the app uses two more parts of ML Kit, which are built into the app as well. One says what a picture shows, such as food or a person. The other finds faces: whether there is one in a picture, and how large. Google says it detects faces and does not recognise people. Google says these parts work entirely on the phone too, and send neither the pictures nor what they find to Google. They are used whether smart reading is on or off.</p>
+<p>Google says these parts of ML Kit do send Google some technical information about how they are working:</p>
 <ul>
 <li>the make and model of your phone, its version of Android and some details of its hardware;</li>
 <li>the name and version of this app;</li>
 <li>a number made for this copy of the app, which Google says is not meant to identify you or your phone;</li>
-<li>how the reader was used and how well it worked, for example the size and format of a picture (not the picture itself), how long the reading took, and error codes.</li>
+<li>how each part was used and how well it worked, for example the size and format of a picture (not the picture itself), how long the work took, and error codes.</li>
 </ul>
-<p>Google says it uses this for diagnostics and usage analytics: to maintain and improve the text reader and to detect misuse. It says the figures travel encrypted and are not passed on to anyone else, and that the reader may also contact Google now and then to fetch fixes and updates. The reader decides by itself when to send its figures. That can be later, and while the app is closed. I never receive any of it. The app has no switch to turn it off. Google explains this on its <a href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy</a> page.</p>
+<p>Google says it uses this for diagnostics and usage analytics: to maintain and improve these parts and to detect misuse. It says the figures travel encrypted and are not passed on to anyone else, and that the parts may also contact Google now and then to fetch fixes and updates. Each part decides by itself when to send its figures. That can be later, and while the app is closed. I never receive any of it. The app has no switch to turn it off. Google explains this on its <a href="https://developers.google.com/ml-kit/terms">ML Kit terms and privacy</a> page.</p>
 
 <h2>6. Photos, camera, files and copied text</h2>
 <p>The app does not ask for permission to use your photo library, camera, location, contacts or microphone.</p>
